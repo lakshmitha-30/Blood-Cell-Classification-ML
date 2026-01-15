@@ -1,0 +1,11 @@
+# Ignore dataset (large files)
+dataset/
+
+# Ignore trained model files
+*.pt
+
+# Ignore notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore Python cache
+__pycache__/
